@@ -201,18 +201,11 @@ For the full method and evaluation, see the [Tech Report](https://arxiv.org/abs/
 Cite the [paper](https://arxiv.org/abs/2612.13193) using the following [BibTeX](CITATION.bib):
 
 ```bibtex
-@misc{liu2026robotarsiunifiedharnesspretraining,
-  title = {Robota-RSI: Toward Unified Harness Pre-Training, Consolidation,
-           and Post-Training for Robot-Use Agents},
-  author = {Yunze Liu and Jing Wang and Jin Cao and Haonan Ge and
-            Wenkun He and Zhuoyang Zhang and Dantong Niu and Yunong Liu and
-            Boyi Li and Zhen Dong and Yuke Zhu and Linxi "Jim" Fan and
-            Song Han and Han Cai},
-  year = {2026},
-  eprint = {2612.13193},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.RO},
-  url = {https://arxiv.org/abs/2612.13193}
+@article{liu2026robota,
+  title={Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents},
+  author={Liu, Yunze and Wang, Jing and Cao, Jin and Ge, Haonan and He, Wenkun and Zhang, Zhuoyang and Niu, Dantong and Liu, Yunong and Li, Boyi and Dong, Zhen and others},
+  journal={arXiv preprint arXiv:2612.13193},
+  year={2026}
 }
 ```
 
