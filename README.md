@@ -209,6 +209,16 @@ Cite the [paper](https://arxiv.org/abs/2612.13193) using the following [BibTeX](
 }
 ```
 
+## Star History
+
+<a href="https://www.star-history.com/#robota-ai/robota&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date" />
+ </picture>
+</a>
+
 <p align="center">
   <sub><a href="https://robota-ai.github.io/robota-rsi/">Project page</a> · <a href="https://arxiv.org/abs/2612.13193">Tech Report</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a></sub>
 </p>
