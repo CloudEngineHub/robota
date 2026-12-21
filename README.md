@@ -1,15 +1,19 @@
 <h1 align="center">Robota Family</h1>
 
 <p align="center">
-  <b>Unified Robot-Use Agents &amp; Closed-Loop Real-to-Sim for Sim-to-Real Agent Evolution</b>
+  <b>Closed-Loop Real-to-Sim, Robot-Use Agents &amp; Vision-Language-Action Retrieval</b>
 </p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.26114"><img src="https://img.shields.io/badge/Paper-Narcissus-2E7D32" alt="Paper: Narcissus"></a>
   <a href="https://arxiv.org/abs/2612.13193"><img src="https://img.shields.io/badge/Paper-Robota--RSI-76B900" alt="Paper: Robota-RSI"></a>
+  <a href="https://arxiv.org/abs/2610.19495"><img src="https://img.shields.io/badge/Paper-Robota--Embed-00796B" alt="Paper: Robota-Embed"></a>
   <br>
   <a href="https://jin-cao-tma.github.io/narcissus/"><img src="https://img.shields.io/badge/Project-Narcissus-2E7D32" alt="Project Page: Narcissus"></a>
   <a href="https://robota-ai.github.io/robota-rsi/"><img src="https://img.shields.io/badge/Project-Robota--RSI-76B900" alt="Project Page: Robota-RSI"></a>
+  <a href="https://robota-ai.github.io/robota-embed/"><img src="https://img.shields.io/badge/Project-Robota--Embed-00796B" alt="Project Page: Robota-Embed"></a>
+  <br>
+  <a href="https://robota-ai.github.io/robota-embed/#retrieval-comparison"><img src="https://img.shields.io/badge/Demo-Robota--Embed-1565C0" alt="Demo: Robota-Embed"></a>
   <a href="https://robota-ai.github.io/robota-rsi/tools.html#terminal"><img src="https://img.shields.io/badge/Demo-Robota--RSI-1565C0" alt="Demo: Robota-RSI"></a>
   <a href="https://robota-ai.github.io/robota-rsi/blog.html"><img src="https://img.shields.io/badge/Blog-Robota--RSI-455A64" alt="Blog: Robota-RSI"></a>
 </p>
@@ -19,8 +23,8 @@
 </p>
 
 <p align="center">
-  <strong>This repository is the unified official home for the Robota family of projects — including <a href="narcissus/">Narcissus</a> and <a href="robota-rsi/">Robota-RSI</a>.</strong><br>
-  Full code releases for both projects are coming soon. Please star and watch this repo for updates!
+  <strong>This is the official home of <a href="narcissus/">Narcissus</a>, <a href="robota-rsi/">Robota-RSI</a>, and <a href="robota-embed/">Robota-Embed</a>.</strong><br>
+  Full code releases are coming soon. Please star and watch this repo for updates!
 </p>
 
 ---
@@ -50,6 +54,17 @@
   <sub><a href="https://arxiv.org/abs/2612.13193">Paper</a> · <a href="https://robota-ai.github.io/robota-rsi/">Project Page</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness &amp; Demo</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a> · <a href="robota-rsi/">Overview</a> · Code (Coming Soon)</sub>
 </td>
 </tr>
+<tr>
+<td width="40%" align="center">
+  <a href="https://robota-ai.github.io/robota-embed/"><img src="robota-embed/assets/split-cup.webp" width="100%" alt="Two robot arms separating stacked red cups using a retrieved human demonstration"></a>
+</td>
+<td width="60%">
+  <a href="robota-embed/"><b>Robota-Embed</b></a><br>
+  Unified VLA Embeddings for Robot In-Context Learning and Evolution.<br>
+  <sub>Robota-Embed uses vision, language, and robot actions to retrieve demonstrations that match the current stage of a task. On five selected ManiSkill tasks, Embed2Evolve raised success from 24% to 68% and used 43.7% fewer policy tokens than direct control with the same frozen GPT-6 Astra model.</sub><br>
+  <sub><a href="https://arxiv.org/abs/2610.19495">Paper</a> · <a href="https://robota-ai.github.io/robota-embed/">Project Page</a> · <a href="https://robota-ai.github.io/robota-embed/#retrieval-comparison">Retrieval Demo</a> · <a href="https://robota-ai.github.io/robota-embed/#real-robot">Robot Demos</a> · <a href="robota-embed/">Overview</a> · Code (Coming Soon)</sub>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>Click a project title to view its full overview inside this repo, or click a thumbnail to open its project page and demos.</sub></p>
@@ -59,6 +74,7 @@
 - **2026.12.17**: **Narcissus** is released! Visit the [project page & real-robot demos](https://jin-cao-tma.github.io/narcissus/), read the [tech report](https://arxiv.org/abs/2612.26114), and check the repo overview in [`narcissus/`](narcissus/). Full code release coming soon.
 - **2026.12.09**: **Robota-RSI** paper is available on [arXiv](https://arxiv.org/abs/2612.13193). The [blog](https://robota-ai.github.io/robota-rsi/blog.html) and interactive [terminal demo](https://robota-ai.github.io/robota-rsi/tools.html#terminal) are live.
 - **2026.12.08**: **Robota-RSI** is released. Visit the [website](https://robota-ai.github.io/robota-rsi/) and [`robota-rsi/`](robota-rsi/).
+- **2026.10.14**: The [Robota-Embed paper](https://arxiv.org/abs/2610.19495) is available on arXiv. Explore the [retrieval examples](https://robota-ai.github.io/robota-embed/#retrieval-comparison) and [real-robot demos](https://robota-ai.github.io/robota-embed/#real-robot).
 
 ## Release Status
 
@@ -66,6 +82,7 @@
 | --- | :---: | :---: | --- |
 | [**Narcissus**](narcissus/) | [arXiv:2612.26114](https://arxiv.org/abs/2612.26114) | [Project Page](https://jin-cao-tma.github.io/narcissus/) | Coming soon in [`narcissus/`](narcissus/) |
 | [**Robota-RSI**](robota-rsi/) | [arXiv:2612.13193](https://arxiv.org/abs/2612.13193) | [Project Page](https://robota-ai.github.io/robota-rsi/) · [Demo](https://robota-ai.github.io/robota-rsi/tools.html#terminal) | Coming soon in [`robota-rsi/`](robota-rsi/) |
+| [**Robota-Embed**](robota-embed/) | [arXiv:2610.19495](https://arxiv.org/abs/2610.19495) | [Project Page](https://robota-ai.github.io/robota-embed/) · [Demo](https://robota-ai.github.io/robota-embed/#retrieval-comparison) | [Coming soon](https://robota-ai.github.io/robota-embed/#release-details) |
 
 ## Citation
 
@@ -88,6 +105,13 @@ If you find any work in the Robota family useful, please cite the corresponding 
   journal={arXiv preprint arXiv:2612.13193},
   year={2026}
 }
+
+@article{liu2026robotaembed,
+  title={Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution},
+  author={Liu, Yunze and Wang, Jing and Wu, Shenrui and He, Wenkun and Zhan, Guanqi and Ma, Xianzheng and Chen, Junyu and Ge, Wenhang and Tang, Haozhan and Gu, Yuchao and others},
+  journal={arXiv preprint arXiv:2610.19495},
+  year={2026}
+}
 ```
 
 ## Star History
@@ -101,5 +125,5 @@ If you find any work in the Robota family useful, please cite the corresponding 
 </a>
 
 <p align="center">
-  <sub><a href="narcissus/">Narcissus</a> (<a href="https://jin-cao-tma.github.io/narcissus/">Page</a> · <a href="https://arxiv.org/abs/2612.26114">arXiv</a>) &nbsp;·&nbsp; <a href="robota-rsi/">Robota-RSI</a> (<a href="https://robota-ai.github.io/robota-rsi/">Page</a> · <a href="https://arxiv.org/abs/2612.13193">arXiv</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a>)</sub>
+  <sub><a href="narcissus/">Narcissus</a> (<a href="https://jin-cao-tma.github.io/narcissus/">Page</a> · <a href="https://arxiv.org/abs/2612.26114">arXiv</a>) &nbsp;·&nbsp; <a href="robota-rsi/">Robota-RSI</a> (<a href="https://robota-ai.github.io/robota-rsi/">Page</a> · <a href="https://arxiv.org/abs/2612.13193">arXiv</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a>) &nbsp;·&nbsp; <a href="robota-embed/">Robota-Embed</a> (<a href="https://robota-ai.github.io/robota-embed/">Page</a> · <a href="https://arxiv.org/abs/2610.19495">arXiv</a> · <a href="https://robota-ai.github.io/robota-embed/#retrieval-comparison">Demo</a>)</sub>
 </p>
