@@ -128,16 +128,6 @@ For full tables, ablations, and interactive episode traces, see the [Project Pag
 - [ ] Tech report (arXiv): coming soon
 - [ ] Code & training scripts: coming soon in `robota-pd/`
 
-## Star History
-
-<a href="https://www.star-history.com/#robota-ai/robota&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=robota-ai/robota&type=Date" />
- </picture>
-</a>
-
 <p align="center">
   <sub><a href="https://robota-ai.github.io/robota-pd/">Project Page</a> · <a href="https://robota-ai.github.io/robota-pd/#case">Case Study</a> · <a href="../README.md">Robota Family</a></sub>
 </p>
