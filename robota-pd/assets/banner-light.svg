@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t">
+<title id="t">Robota-PD: Privileged distillation within pure RL.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif}
+.tr{fill:none;stroke:#C2DCA0;stroke-width:1.6}
+.pl{fill:none;stroke:#5A9416;stroke-width:2;stroke-linecap:round;stroke-dasharray:7 100;stroke-dashoffset:7;opacity:0;animation:run 5.4s linear infinite}
+@keyframes run{0%{stroke-dashoffset:7;opacity:0}6%{opacity:1}45%{opacity:1}50%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
+.nd{fill:#8CC63F}
+.ho{fill:#FCFCF9;stroke:#8CC63F;stroke-width:2}
+.ring{fill:none;stroke:#8CC63F;stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 5.4s ease-out infinite}
+@keyframes ring{0%,46%{opacity:0;transform:scale(1)}50%{opacity:.8;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+.shine{animation:shine 7s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}40%,100%{transform:translateX(860px)}}
+@media (prefers-reduced-motion:reduce){.pl,.ring,.shine{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCFCF9"/><stop offset="1" stop-color="#F2F5EA"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1A1A1A" fill-opacity=".07"/></pattern>
+<radialGradient id="glowC" cx="0.5" cy="1.1" r="0.55"><stop offset="0" stop-color="#D7EDBB" stop-opacity=".45"/><stop offset="1" stop-color="#D7EDBB" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowL" cx="0" cy="0" r="0.35"><stop offset="0" stop-color="#D7EDBB" stop-opacity=".30"/><stop offset="1" stop-color="#D7EDBB" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowR" cx="1" cy="0" r="0.35"><stop offset="0" stop-color="#D7EDBB" stop-opacity=".30"/><stop offset="1" stop-color="#D7EDBB" stop-opacity="0"/></radialGradient>
+<linearGradient id="pd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F8A00"/><stop offset="1" stop-color="#76B900"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="28" fill="url(#dots)"/>
+<rect width="1200" height="330" rx="28" fill="url(#glowC)"/>
+<rect width="1200" height="330" rx="28" fill="url(#glowL)"/>
+<rect width="1200" height="330" rx="28" fill="url(#glowR)"/>
+<path d="M0 104 L154 104 Q168 104 168 118 L168 182 Q168 196 182 196 L262 196" class="tr"/>
+<path d="M0 104 L154 104 Q168 104 168 118 L168 182 Q168 196 182 196 L262 196" class="pl" pathLength="100" style="animation-delay:0.0s"/>
+<path d="M74 162 L74 214 Q74 228 88 228 L150 228" class="tr"/>
+<path d="M74 162 L74 214 Q74 228 88 228 L150 228" class="pl" pathLength="100" style="animation-delay:0.9s"/>
+<path d="M118 284 L212 284 Q226 284 226 270 L226 260 Q226 246 240 246 L318 246" class="tr"/>
+<path d="M118 284 L212 284 Q226 284 226 270 L226 260 Q226 246 240 246 L318 246" class="pl" pathLength="100" style="animation-delay:1.8s"/>
+<path d="M196 330 L196 320 Q196 306 210 306 L330 306" class="tr"/>
+<path d="M196 330 L196 320 Q196 306 210 306 L330 306" class="pl" pathLength="100" style="animation-delay:2.7s"/>
+<path d="M1200 92 L1066 92 Q1052 92 1052 106 L1052 146 Q1052 160 1038 160 L968 160" class="tr"/>
+<path d="M1200 92 L1066 92 Q1052 92 1052 106 L1052 146 Q1052 160 1038 160 L968 160" class="pl" pathLength="100" style="animation-delay:3.6s"/>
+<path d="M1134 58 L1134 106 Q1134 120 1120 120 L1084 120" class="tr"/>
+<path d="M1134 58 L1134 106 Q1134 120 1120 120 L1084 120" class="pl" pathLength="100" style="animation-delay:4.5s"/>
+<path d="M1200 214 L1108 214 Q1094 214 1094 228 L1094 262 Q1094 276 1080 276 L990 276" class="tr"/>
+<path d="M1200 214 L1108 214 Q1094 214 1094 228 L1094 262 Q1094 276 1080 276 L990 276" class="pl" pathLength="100" style="animation-delay:0.0s"/>
+<path d="M1160 330 L1160 314 Q1160 300 1146 300 L1120 300" class="tr"/>
+<path d="M1160 330 L1160 314 Q1160 300 1146 300 L1120 300" class="pl" pathLength="100" style="animation-delay:0.9s"/>
+<path d="M904 306 L1020 306" class="tr"/>
+<path d="M904 306 L1020 306" class="pl" pathLength="100" style="animation-delay:1.8s"/>
+<circle cx="262" cy="196" r="6" class="ring" style="animation-delay:0.0s"/><circle cx="262" cy="196" r="6" class="nd"/>
+<circle cx="74" cy="162" r="6" class="ho"/>
+<circle cx="150" cy="228" r="6" class="ring" style="animation-delay:0.9s"/><circle cx="150" cy="228" r="6" class="nd"/>
+<circle cx="118" cy="284" r="6" class="ring" style="animation-delay:1.8s"/><circle cx="118" cy="284" r="6" class="nd"/>
+<circle cx="318" cy="246" r="6" class="ho"/>
+<circle cx="330" cy="306" r="6" class="ring" style="animation-delay:2.7s"/><circle cx="330" cy="306" r="6" class="nd"/>
+<circle cx="968" cy="160" r="6" class="ho"/>
+<circle cx="1134" cy="58" r="6" class="ring" style="animation-delay:4.5s"/><circle cx="1134" cy="58" r="6" class="nd"/>
+<circle cx="1084" cy="120" r="6" class="ho"/>
+<circle cx="990" cy="276" r="6" class="ring" style="animation-delay:0.0s"/><circle cx="990" cy="276" r="6" class="nd"/>
+<circle cx="1120" cy="300" r="6" class="ring" style="animation-delay:0.9s"/><circle cx="1120" cy="300" r="6" class="nd"/>
+<circle cx="904" cy="306" r="6" class="ho"/>
+<clipPath id="tclip"><text x="600" y="174" text-anchor="middle" font-size="118" font-weight="700" letter-spacing="-4.5">Robota-PD</text></clipPath>
+<text x="600" y="174" text-anchor="middle" font-size="118" font-weight="700" letter-spacing="-4.5"><tspan fill="#151515">Robota</tspan><tspan fill="url(#pd)">-PD</tspan></text>
+<g clip-path="url(#tclip)"><g class="shine"><rect x="136" y="60" width="100" height="130" fill="url(#shine)" transform="skewX(-18)"/></g></g>
+<rect x="360" y="244" width="282" height="14" rx="3" fill="#CFE8A8"/>
+<text x="600" y="252" text-anchor="middle" font-size="31" letter-spacing="-0.5"><tspan font-weight="600" fill="#3F6E00">Privileged distillation</tspan><tspan font-weight="500" fill="#3A3A3A"> within pure RL.</tspan></text>
+<rect x="0.5" y="0.5" width="1199" height="329" rx="27.5" fill="none" stroke="#E4E1D6"/>
+</svg>
