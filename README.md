@@ -97,7 +97,7 @@
 | [**Robota-PD**](robota-pd/) | [arXiv:2612.46308](https://arxiv.org/abs/2612.46308) | [Project Page](https://robota-ai.github.io/robota-pd/) | Coming soon in [`robota-pd/`](robota-pd/) |
 | [**Narcissus**](narcissus/) | [arXiv:2612.26114](https://arxiv.org/abs/2612.26114) | [Project Page](https://jin-cao-tma.github.io/narcissus/) | Coming soon in [`narcissus/`](narcissus/) |
 | [**Robota-RSI**](robota-rsi/) | [arXiv:2612.13193](https://arxiv.org/abs/2612.13193) | [Project Page](https://robota-ai.github.io/robota-rsi/) · [Demo](https://robota-ai.github.io/robota-rsi/tools.html#terminal) | Coming soon in [`robota-rsi/`](robota-rsi/) |
-| [**Robota-Embed**](robota-embed/) | [arXiv:2610.19495](https://arxiv.org/abs/2610.19495) | [Project Page](https://robota-ai.github.io/robota-embed/) · [Demo](https://robota-ai.github.io/robota-embed/#retrieval-comparison) | [Coming soon](https://robota-ai.github.io/robota-embed/#release-details) |
+| [**Robota-Embed**](robota-embed/) | [arXiv:2610.19495](https://arxiv.org/abs/2610.19495) | [Project Page](https://robota-ai.github.io/robota-embed/) · [Demo](https://robota-ai.github.io/robota-embed/#retrieval-comparison) | Coming soon in [`robota-embed/`](robota-embed/) |
 
 ## Citation
 
