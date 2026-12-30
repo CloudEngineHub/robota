@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://robota-ai.github.io/robota-pd/"><img src="./assets/btn-project.svg" alt="Project Page" height="34"></a>
   <a href="https://robota-ai.github.io/robota-pd/#case"><img src="./assets/btn-case.svg" alt="Case Study" height="34"></a>
-  <a href="#release"><img src="./assets/btn-arxiv.svg" alt="arXiv (Coming Soon)" height="34"></a>
+  <a href="https://arxiv.org/abs/2612.46308"><img src="./assets/btn-arxiv.svg" alt="arXiv 2612.46308" height="34"></a>
   <a href="#release"><img src="./assets/btn-code.svg" alt="Code (Coming Soon)" height="34"></a>
 </p>
 
@@ -27,14 +27,14 @@
   <sub><sup>*</sup> Equal contribution&nbsp;&nbsp;·&nbsp;&nbsp;<sup>†</sup> Corresponding author</sub>
 </p>
 
-<p align="center"><strong>Code &amp; arXiv tech report: coming soon</strong></p>
+<p align="center"><strong>Tech report: <a href="https://arxiv.org/abs/2612.46308">arXiv:2612.46308</a>&nbsp;&nbsp;·&nbsp;&nbsp;Code: coming soon</strong></p>
 <p align="center"><strong>If you find Robota-PD useful, please star this repo and stay tuned for the release!</strong></p>
 
 ---
 
 ## What's New
 
-- **2026.12.29**: Robota-PD is released. Visit the [project page](https://robota-ai.github.io/robota-pd/) and explore the interactive [case study](https://robota-ai.github.io/robota-pd/#case). Tech report (arXiv) and code are coming soon.
+- **2026.12.29**: Robota-PD is released. Visit the [project page](https://robota-ai.github.io/robota-pd/) and explore the interactive [case study](https://robota-ai.github.io/robota-pd/#case), or read the [tech report](https://arxiv.org/abs/2612.46308). Code is coming soon.
 
 ## TL;DR
 
@@ -125,9 +125,25 @@ For full tables, ablations, and interactive episode traces, see the [Project Pag
 ## Release
 
 - [x] [Project page](https://robota-ai.github.io/robota-pd/) and [interactive case study](https://robota-ai.github.io/robota-pd/#case)
-- [ ] Tech report (arXiv): coming soon
+- [x] Tech report ([arXiv:2612.46308](https://arxiv.org/abs/2612.46308))
 - [ ] Code & training scripts: coming soon in `robota-pd/`
 
+## Citation
+
+Cite the [paper](https://arxiv.org/abs/2612.46308) using the following [BibTeX](../CITATION.bib):
+
+```bibtex
+@misc{wu2026robotapd,
+  title={Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation},
+  author={Peiran Wu and Yunze Liu and Jing Wang and Haonan Ge and Yuchao Gu and Jin Cao and Yunong Liu and Zhuoyang Zhang and Wenkun He and Yecheng Wu and Dantong Niu and Zhen Dong and Yuke Zhu and Linxi Fan and Song Han and Han Cai},
+  year={2026},
+  eprint={2612.46308},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.46308}
+}
+```
+
 <p align="center">
-  <sub><a href="https://robota-ai.github.io/robota-pd/">Project Page</a> · <a href="https://robota-ai.github.io/robota-pd/#case">Case Study</a> · <a href="../README.md">Robota Family</a></sub>
+  <sub><a href="https://robota-ai.github.io/robota-pd/">Project Page</a> · <a href="https://robota-ai.github.io/robota-pd/#case">Case Study</a> · <a href="https://arxiv.org/abs/2612.46308">arXiv</a> · <a href="../README.md">Robota Family</a></sub>
 </p>

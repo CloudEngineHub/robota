@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.46308"><img src="https://img.shields.io/badge/Paper-Robota--PD-76B900" alt="Paper: Robota-PD"></a>
   <a href="https://arxiv.org/abs/2612.26114"><img src="https://img.shields.io/badge/Paper-Narcissus-2E7D32" alt="Paper: Narcissus"></a>
   <a href="https://arxiv.org/abs/2612.13193"><img src="https://img.shields.io/badge/Paper-Robota--RSI-76B900" alt="Paper: Robota-RSI"></a>
   <a href="https://arxiv.org/abs/2610.19495"><img src="https://img.shields.io/badge/Paper-Robota--Embed-00796B" alt="Paper: Robota-Embed"></a>
@@ -41,7 +42,7 @@
   <a href="robota-pd/"><b>Robota-PD</b></a><br>
   Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation.<br>
   <sub>Frozen-teacher dual-branch privileged distillation within pure RL. Robota-PD-Fast lifts low-effort success from 13.3% to 46.3% on LIBERO (2.5× fewer thinking tokens) and 17.7% to 29.3% on zero-shot RoboDojo (2.7× fewer); Robota-PD-Lite reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours and 71.3% on all four suites in 6k+ (vs. 74.4% in 20k+ for PEAR LIBERO-only).</sub><br>
-  <sub>Paper (Coming Soon) · <a href="https://robota-ai.github.io/robota-pd/">Project Page</a> · <a href="robota-pd/">Overview</a> · Code (Coming Soon)</sub>
+  <sub><a href="https://arxiv.org/abs/2612.46308">Paper</a> · <a href="https://robota-ai.github.io/robota-pd/">Project Page</a> · <a href="robota-pd/">Overview</a> · Code (Coming Soon)</sub>
 </td>
 </tr>
 <tr>
@@ -83,7 +84,7 @@
 
 ## What's New
 
-- **2026.12.29**: **Robota-PD** is released! Visit the [project page](https://robota-ai.github.io/robota-pd/) and check the repo overview in [`robota-pd/`](robota-pd/). Tech report (arXiv) and full code release coming soon.
+- **2026.12.29**: **Robota-PD** is released! Visit the [project page](https://robota-ai.github.io/robota-pd/), read the [tech report](https://arxiv.org/abs/2612.46308), and check the repo overview in [`robota-pd/`](robota-pd/). Full code release coming soon.
 - **2026.12.17**: **Narcissus** is released! Visit the [project page & real-robot demos](https://jin-cao-tma.github.io/narcissus/), read the [tech report](https://arxiv.org/abs/2612.26114), and check the repo overview in [`narcissus/`](narcissus/). Full code release coming soon.
 - **2026.12.09**: **Robota-RSI** paper is available on [arXiv](https://arxiv.org/abs/2612.13193). The [blog](https://robota-ai.github.io/robota-rsi/blog.html) and interactive [terminal demo](https://robota-ai.github.io/robota-rsi/tools.html#terminal) are live.
 - **2026.12.08**: **Robota-RSI** is released. Visit the [website](https://robota-ai.github.io/robota-rsi/) and [`robota-rsi/`](robota-rsi/).
@@ -93,7 +94,7 @@
 
 | Project | Tech Report | Project Page & Demos | Code Release |
 | --- | :---: | :---: | --- |
-| [**Robota-PD**](robota-pd/) | Coming soon | [Project Page](https://robota-ai.github.io/robota-pd/) | Coming soon in [`robota-pd/`](robota-pd/) |
+| [**Robota-PD**](robota-pd/) | [arXiv:2612.46308](https://arxiv.org/abs/2612.46308) | [Project Page](https://robota-ai.github.io/robota-pd/) | Coming soon in [`robota-pd/`](robota-pd/) |
 | [**Narcissus**](narcissus/) | [arXiv:2612.26114](https://arxiv.org/abs/2612.26114) | [Project Page](https://jin-cao-tma.github.io/narcissus/) | Coming soon in [`narcissus/`](narcissus/) |
 | [**Robota-RSI**](robota-rsi/) | [arXiv:2612.13193](https://arxiv.org/abs/2612.13193) | [Project Page](https://robota-ai.github.io/robota-rsi/) · [Demo](https://robota-ai.github.io/robota-rsi/tools.html#terminal) | Coming soon in [`robota-rsi/`](robota-rsi/) |
 | [**Robota-Embed**](robota-embed/) | [arXiv:2610.19495](https://arxiv.org/abs/2610.19495) | [Project Page](https://robota-ai.github.io/robota-embed/) · [Demo](https://robota-ai.github.io/robota-embed/#retrieval-comparison) | [Coming soon](https://robota-ai.github.io/robota-embed/#release-details) |
@@ -103,6 +104,16 @@
 If you find any work in the Robota family useful, please cite the corresponding paper(s) (see [`CITATION.bib`](CITATION.bib)):
 
 ```bibtex
+@misc{wu2026robotapd,
+  title={Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation},
+  author={Peiran Wu and Yunze Liu and Jing Wang and Haonan Ge and Yuchao Gu and Jin Cao and Yunong Liu and Zhuoyang Zhang and Wenkun He and Yecheng Wu and Dantong Niu and Zhen Dong and Yuke Zhu and Linxi Fan and Song Han and Han Cai},
+  year={2026},
+  eprint={2612.46308},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.46308}
+}
+
 @misc{cao2026narcissusanyvideoanyrobotrealtosim,
   title={Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution},
   author={Jin Cao and Wenkun He and Shixun Huang and Haonan Ge and Yunze Liu and Jing Wang and Yunong Liu and Peter Yichen Chen and Zhen Dong and Yuke Zhu and Linxi "Jim" Fan and Song Han and Han Cai},
@@ -139,5 +150,5 @@ If you find any work in the Robota family useful, please cite the corresponding 
 </a>
 
 <p align="center">
-  <sub><a href="robota-pd/">Robota-PD</a> (<a href="https://robota-ai.github.io/robota-pd/">Page</a>) &nbsp;·&nbsp; <a href="narcissus/">Narcissus</a> (<a href="https://jin-cao-tma.github.io/narcissus/">Page</a> · <a href="https://arxiv.org/abs/2612.26114">arXiv</a>) &nbsp;·&nbsp; <a href="robota-rsi/">Robota-RSI</a> (<a href="https://robota-ai.github.io/robota-rsi/">Page</a> · <a href="https://arxiv.org/abs/2612.13193">arXiv</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a>) &nbsp;·&nbsp; <a href="robota-embed/">Robota-Embed</a> (<a href="https://robota-ai.github.io/robota-embed/">Page</a> · <a href="https://arxiv.org/abs/2610.19495">arXiv</a> · <a href="https://robota-ai.github.io/robota-embed/#retrieval-comparison">Demo</a>)</sub>
+  <sub><a href="robota-pd/">Robota-PD</a> (<a href="https://robota-ai.github.io/robota-pd/">Page</a> · <a href="https://arxiv.org/abs/2612.46308">arXiv</a>) &nbsp;·&nbsp; <a href="narcissus/">Narcissus</a> (<a href="https://jin-cao-tma.github.io/narcissus/">Page</a> · <a href="https://arxiv.org/abs/2612.26114">arXiv</a>) &nbsp;·&nbsp; <a href="robota-rsi/">Robota-RSI</a> (<a href="https://robota-ai.github.io/robota-rsi/">Page</a> · <a href="https://arxiv.org/abs/2612.13193">arXiv</a> · <a href="https://robota-ai.github.io/robota-rsi/tools.html">Harness</a> · <a href="https://robota-ai.github.io/robota-rsi/blog.html">Blog</a>) &nbsp;·&nbsp; <a href="robota-embed/">Robota-Embed</a> (<a href="https://robota-ai.github.io/robota-embed/">Page</a> · <a href="https://arxiv.org/abs/2610.19495">arXiv</a> · <a href="https://robota-ai.github.io/robota-embed/#retrieval-comparison">Demo</a>)</sub>
 </p>
